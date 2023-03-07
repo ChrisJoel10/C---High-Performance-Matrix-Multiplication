@@ -4,6 +4,9 @@
 #include <vector>
 #include <iostream>
 
-// Function declarations will go here
+// Naive matrix multiplication
+void multiply_naive(const std::vector<std::vector<double>>& A,
+                    const std::vector<std::vector<double>>& B,
+                    std::vector<std::vector<double>>& C);
 
 #endif // MATRIX_MUL_H
