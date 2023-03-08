@@ -9,4 +9,9 @@ void multiply_naive(const std::vector<std::vector<double>>& A,
                     const std::vector<std::vector<double>>& B,
                     std::vector<std::vector<double>>& C);
 
+// Transposed matrix multiplication
+void multiply_transposed(const std::vector<std::vector<double>>& A,
+                         const std::vector<std::vector<double>>& B,
+                         std::vector<std::vector<double>>& C);
+
 #endif // MATRIX_MUL_H

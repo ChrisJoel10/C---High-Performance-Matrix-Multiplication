@@ -31,5 +31,10 @@ int main() {
         multiply_naive(A, B, C);
     }
 
+    {
+        Timer t("Transposed Multiplication");
+        multiply_transposed(A, B, C);
+    }
+
     return 0;
 }
