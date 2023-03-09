@@ -36,5 +36,10 @@ int main() {
         multiply_transposed(A, B, C);
     }
 
+    {
+        Timer t("Blocked Multiplication");
+        multiply_blocked(A, B, C);
+    }
+
     return 0;
 }
