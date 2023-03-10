@@ -6,4 +6,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 include_directories(include)
 
-add_executable(matrix_mul src/main.cpp src/naive.cpp src/transposed.cpp src/blocked.cpp)
+add_executable(matrix_mul src/main.cpp src/naive.cpp src/transposed.cpp src/blocked.cpp src/simd.cpp)
+if(MSVC)
+    target_compile_options(matrix_mul PRIVATE /arch:AVX2)
+else()
+    target_compile_options(matrix_mul PRIVATE -mavx2 -mfma)
+endif()

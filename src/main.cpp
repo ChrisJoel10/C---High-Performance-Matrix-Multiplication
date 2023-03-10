@@ -41,5 +41,10 @@ int main() {
         multiply_blocked(A, B, C);
     }
 
+    {
+        Timer t("SIMD (AVX2) Multiplication");
+        multiply_simd(A, B, C);
+    }
+
     return 0;
 }
