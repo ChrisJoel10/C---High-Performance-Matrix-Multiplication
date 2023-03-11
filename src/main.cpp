@@ -46,5 +46,10 @@ int main() {
         multiply_simd(A, B, C);
     }
 
+    {
+        Timer t("Parallel (OpenMP) Multiplication");
+        multiply_parallel(A, B, C);
+    }
+
     return 0;
 }

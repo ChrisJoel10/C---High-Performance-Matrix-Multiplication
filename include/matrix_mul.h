@@ -24,4 +24,9 @@ void multiply_simd(const std::vector<std::vector<double>>& A,
                    const std::vector<std::vector<double>>& B,
                    std::vector<std::vector<double>>& C);
 
+// Parallel (OpenMP) matrix multiplication
+void multiply_parallel(const std::vector<std::vector<double>>& A,
+                       const std::vector<std::vector<double>>& B,
+                       std::vector<std::vector<double>>& C);
+
 #endif // MATRIX_MUL_H
