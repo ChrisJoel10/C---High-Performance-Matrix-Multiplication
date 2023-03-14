@@ -46,13 +46,15 @@ Parallel Test Passed
 All Unit Tests Passed!
 ```
 
-## Performance Results (Simulated)
+## Performance Results (Actual)
 Matrix Size: 1024x1024
 
 | Method | Time (ms) | Speedup |
 |--------|-----------|---------|
-| Naive | 4500 | 1x |
-| Transposed | 850 | 5.3x |
-| Blocked | 420 | 10.7x |
-| SIMD (AVX2) | 110 | 40.9x |
-| Parallel (OpenMP) | 35 | 128.5x |
+| Naive | 4389.06 | 1x |
+| Transposed | 2049.36 | 2.14x |
+| Blocked | 2360.97 | 1.86x |
+| SIMD (AVX2) | 933.48 | 4.70x |
+| Parallel (OpenMP) | 3022.45 | 1.45x |
+
+*Note: Parallel performance may vary based on CPU core count and overhead. Blocked performance depends on cache size tuning.*
