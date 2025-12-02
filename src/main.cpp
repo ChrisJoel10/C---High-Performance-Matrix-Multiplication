@@ -16,7 +16,7 @@ void fill_matrix(std::vector<std::vector<double>>& mat) {
 }
 
 int main() {
-    int N = 512; // Matrix size
+    int N = 1024; // Matrix size
     std::vector<std::vector<double>> A(N, std::vector<double>(N));
     std::vector<std::vector<double>> B(N, std::vector<double>(N));
     std::vector<std::vector<double>> C(N, std::vector<double>(N));

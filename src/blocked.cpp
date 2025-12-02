@@ -7,6 +7,11 @@ void multiply_blocked(const std::vector<std::vector<double>>& A,
     int n = A.size();
     int block_size = 64; // Block size can be tuned
 
+    // Clear C
+    for (auto& row : C) {
+        std::fill(row.begin(), row.end(), 0.0);
+    }
+
     for (int i = 0; i < n; i += block_size) {
         for (int j = 0; j < n; j += block_size) {
             for (int k = 0; k < n; k += block_size) {
